@@ -1,0 +1,18 @@
+import React from "react";
+import { Routes, Route } from "react-router-dom";
+import Layout from "./components/Layout";
+import Home from "./pages/Home";
+import Encode from "./pages/Encode";
+import Decode from "./pages/Decode";
+
+export default function App() {
+  return (
+    <Layout>
+      <Routes>
+        <Route path="/"        element={<Home />} />
+        <Route path="/encode"  element={<Encode />} />
+        <Route path="/decode"  element={<Decode />} />
+      </Routes>
+    </Layout>
+  );
+}
